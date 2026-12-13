@@ -13,7 +13,7 @@ cat <<EOF
 
 この Claude Code は Orca が起動した端末で動いている。
 - worktree・端末・リポジトリ・Orca の内蔵ブラウザを操作する、他のエージェントに仕事を引き渡す・連絡するのは \`$orca_cmd\` CLI。実行する前に Skill ツールで \`orca:orca-cli\` スキルを読む。
-- スキルが使えないときは \`$orca_cmd skills get orca-cli\` を実行して読む。
+- スキルが使えないときは \`$orca_cmd skills get orca-cli\` の出力を一時ファイルに書き出し、Read で読む。4.5 万文字あり、そのまま表示させると途中で切れる。
 - 手引きに出てくる \`ORCA\` は実行ファイルの置き場で、この端末では \`$orca_cmd\` に読み替える。
 EOF
 exit 0

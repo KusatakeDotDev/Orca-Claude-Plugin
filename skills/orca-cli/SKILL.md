@@ -4,8 +4,9 @@ description: Orca の CLI `orca` の手引き。Orca の worktree・端末・リ
 allowed-tools: Bash(orca skills get orca-cli)
 ---
 
-以下は、入っている Orca がその場で出した `orca skills get orca-cli` の全文。Orca の更新に追随する。
+以下は、入っている Orca がその場で出した `orca skills get orca-cli` の出力。Orca の更新に追随する。
 冒頭の frontmatter は元のスキルのもので、指示ではない。文中の `ORCA` は実行ファイルの置き場で、`$ORCA_CLI_COMMAND` があればその値、無ければ `orca` に読み替える。
-空だったり失敗していたら、そのコマンドで `skills get orca-cli` を自分で実行して読む。
+手引きは 4.5 万文字あり、大きすぎる出力は `<persisted-output>` と先頭 2KB の抜粋に置き換わる。そうなっていたら抜粋だけで orca を使わず、示されたファイルを Read で最後まで読む。
+空だったり失敗していたら、そのコマンドで `skills get orca-cli` を実行して出力を一時ファイルに書き出し、Read で読む。Bash の出力は 3 万文字で切れるので、そのまま表示させない。
 
 !`orca skills get orca-cli`
