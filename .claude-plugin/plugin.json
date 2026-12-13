@@ -1,0 +1,10 @@
+{
+  "name": "orca",
+  "version": "0.1.0",
+  "description": "Orca の中で起動した Claude Code にだけ、orca CLI の使い方を教える。手引きは入っている Orca からその場で取り出す。",
+  "license": "MIT",
+  "repository": "https://github.com/KusatakeDotDev/Orca-Claude-Plugin",
+  "author": {
+    "name": "KusatakeDotDev"
+  }
+}
