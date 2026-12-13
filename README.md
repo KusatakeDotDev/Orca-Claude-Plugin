@@ -9,7 +9,7 @@ Orca の中で起動した Claude Code にだけ、`orca` CLI の使い方を教
 
 ```
 /plugin marketplace add KusatakeDotDev/Orca-Claude-Plugins
-/plugin install orca@orca-claude-plugin
+/plugin install orca@orca-claude-plugins
 ```
 
 ## Orca が入れたスキルを止める
