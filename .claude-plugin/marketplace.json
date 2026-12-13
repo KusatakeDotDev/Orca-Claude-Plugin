@@ -1,0 +1,16 @@
+{
+  "name": "orca-claude-plugins",
+  "owner": {
+    "name": "KusatakeDotDev"
+  },
+  "plugins": [
+    {
+      "name": "orca",
+      "source": "./",
+      "description": "Orca の中で起動した Claude Code にだけ、orca CLI の使い方を教える。"
+    }
+  ],
+  "metadata": {
+    "description": "Orca の中で動く Claude Code 向けのプラグイン。"
+  }
+}
