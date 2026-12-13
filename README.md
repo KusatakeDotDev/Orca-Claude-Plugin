@@ -8,7 +8,7 @@ Orca の中で起動した Claude Code にだけ、`orca` CLI の使い方を教
 ## インストール
 
 ```
-/plugin marketplace add KusatakeDotDev/Orca-Claude-Plugin
+/plugin marketplace add KusatakeDotDev/Orca-Claude-Plugins
 /plugin install orca@orca-claude-plugin
 ```
 
