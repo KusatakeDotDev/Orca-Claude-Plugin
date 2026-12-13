@@ -26,6 +26,20 @@ Orca は `~/.claude/skills/orca-cli` に同じ手引きのスキルを入れる�
 
 `SKILL.md` を書き換える方法は、`orca skills update` で上書きされるので使わない。
 
+## スキルを確認なしで読ませる
+
+許可モードが default のとき、Claude が `orca:orca-cli` スキルを読むたびに確認が出る。出さないようにするには、`~/.claude/settings.json` の許可ルールに足す。上の `skillOverrides` と同じファイルに書ける。
+
+```json
+{
+  "permissions": {
+    "allow": ["Skill(orca:orca-cli)"]
+  }
+}
+```
+
+スキルの中で手引きを取り出すコマンド（`orca-guide.sh`）は、スキル自身の `allowed-tools` で許可してあるので、別のルールは要らない。
+
 ## 必要なもの
 
 - `orca` が PATH にあること。`$ORCA_CLI_COMMAND` があれば、PATH の `orca` の代わりにその値を使う
